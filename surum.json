@@ -1,0 +1,14 @@
+{
+ "code": 4,
+ "name": "1.2",
+ "minSdk": 26,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.2.apk",
+ "sha256": "88a819613c5dff0f2bda268df0fa67fa9970c6f201f3d5594d4436260f677527",
+ "size": 9523083,
+ "notes": [
+  "4.500 kelime: A1, A2 ve B1'in temel kelimeleri eklendi.",
+  "Kelime kartını sağa kaydır biliyorum, sola kaydır bilmiyorum.",
+  "Bildirime dokununca kelime kartı kilidi açmadan açılır.",
+  "Kartlarda fiil halleri, kelime ailesi ve zıt anlam."
+ ]
+}
