@@ -96,3 +96,7 @@ footer{margin-top:clamp(80px,11vw,150px);padding:34px var(--yan) 44px;background
 [data-g=cam] .gok::after{background:linear-gradient(transparent 40%,color-mix(in srgb,var(--deep) 78%,transparent) 62%,var(--deep) 96%),linear-gradient(90deg,color-mix(in srgb,var(--deep) 88%,transparent) 30%,transparent 62%)}
 @media(max-width:900px){.gok div{background-size:cover;background-position:50% 62%}.gok::after,[data-g=cam] .gok::after{background:linear-gradient(color-mix(in srgb,var(--deep) 72%,transparent),color-mix(in srgb,var(--deep) 50%,transparent) 76px,transparent 150px),linear-gradient(transparent 20%,color-mix(in srgb,var(--deep) 76%,transparent) 42%,color-mix(in srgb,var(--deep) 88%,transparent) 62%,var(--deep) 94%)}}
 @media(max-width:600px){.gok div{background-size:auto 142%;background-position:50% 100%}}
+.dinle{display:inline-grid;place-items:center;width:44px;height:44px;margin-right:12px;border-radius:50%;background:var(--sun);color:var(--front);vertical-align:middle;cursor:pointer;border:0;padding:0}
+.dinle svg,.kart .dinle svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.kart.son .dugme{margin-top:22px}
+@media(max-width:900px){.gunler button{flex:1;padding-inline:0!important;text-align:center}}

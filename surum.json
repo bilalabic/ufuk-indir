@@ -1,14 +1,15 @@
 {
- "code": 4,
- "name": "1.2",
+ "code": 5,
+ "name": "1.3",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.2.apk",
- "sha256": "88a819613c5dff0f2bda268df0fa67fa9970c6f201f3d5594d4436260f677527",
- "size": 9523083,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.3.apk",
+ "sha256": "5dca155e27669a664630bd8546efbb93b0bde2b200770c220300f460018027e0",
+ "size": 23691207,
  "notes": [
-  "4.500 kelime: A1, A2 ve B1'in temel kelimeleri eklendi.",
-  "Kelime kartını sağa kaydır biliyorum, sola kaydır bilmiyorum.",
-  "Bildirime dokununca kelime kartı kilidi açmadan açılır.",
-  "Kartlarda fiil halleri, kelime ailesi ve zıt anlam."
+  "Kelimeler artık doğal bir sesle, beklemeden ve internetsiz okunuyor.",
+  "1.300’den fazla yeni kelime: Günlük kalıplar alanı geldi, bütün liste baştan gözden geçirildi.",
+  "Yeni kelimeler en kolay seviyeden başlıyor, bildikçe yükseliyor.",
+  "Kilit ekranı, ana ekran, bildirim ve sayaç ayrı ayrı açılıp kapanıyor.",
+  "Yedek alma, geri yükleme ve baştan başlama."
  ]
 }
