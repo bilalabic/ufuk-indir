@@ -1,0 +1,35 @@
+# Ufuk
+
+> Android kilit ekranında her açılışta seviyeye uygun bir İngilizce kelime gösteren, Türkçe konuşanlar için ücretsiz ve reklamsız kelime öğrenme uygulaması. Geliştiren: Bilal Abiç.
+
+İndirme ve bilgi: https://bilalabic.github.io/ufuk-indir/
+
+## Sık sorulanlar
+
+### Ufuk ne yapar?
+Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş ve on soruluk pratik turları var.
+
+### Ücretsiz mi?
+Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
+
+### Hangi seviyeler için uygun?
+A1’den C1’e beş seviye var, toplam 6.700’den fazla kelime. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
+
+### Kelimeleri nasıl akılda tutturur?
+Aralıklı tekrar kullanır: kelime 1, 3, 7, 14, 30, 90 ve 180 gün arayla yeniden gelir. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
+
+### Yazılımcılar için kelime var mı?
+Var. Yazılım, yapay zekâ ve veri, siber güvenlik ve bulut ayrı alanlardır. İş, finans, akademik, sağlık, hukuk, turizm, yemek, spor, duygular, ev, bilim ve medya da seçilebilir.
+
+### İnternetsiz çalışır mı?
+Evet. Kelimeler ve okunuşları uygulamanın içindedir. Örnek cümlelerin sesleri isteğe bağlıdır, bir kez indirilir.
+
+### Hangi telefonlarda çalışır?
+Android 8 ve üzeri telefonlarda. iPhone sürümü yok.
+
+### Google Play’de var mı?
+Henüz yok. Şimdilik bu sayfadan indirilir; sonraki sürümleri uygulama kendisi haber verir.
+
+### Duvar kâğıdım değişir mi?
+Kilit ekranını seçersen değişir ve Ufuk eskisini saklamaz. Değişmesini istemezsen kelimeyi yalnız bildirimde ya da yalnız uygulamada görebilirsin.
+

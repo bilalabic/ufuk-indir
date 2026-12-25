@@ -1,7 +1,11 @@
-# Ufuk indir
+# Ufuk: kilit ekranında İngilizce kelime
 
-Ufuk'un yüklenebilir sürümleri. Uygulama yeni sürüm olup olmadığını buradaki `surum.json` dosyasından öğrenir.
+Telefonunu her açışında kilit ekranında seviyene uygun bir İngilizce kelime gösteren ücretsiz Android uygulaması. A1’den C1’e 6.700’den fazla kelime, 18 alan, sesli okunuş, aralıklı tekrar ve pratik. Reklam yok, hesap yok.
 
-**[İndirme sayfasını aç](https://bilalabic.github.io/ufuk-indir/)** (Android 8 ve üzeri)
+**İndir:** https://bilalabic.github.io/ufuk-indir/
 
-Ufuk, kilit ekranında günün manzarasının üstünde seviyene uygun bir İngilizce kelime gösterir. Hesap ve reklam yok; kelimelerin ve kullanım bilgilerin telefonunda kalır.
+![Ufuk ile kilit ekranı](img/paylas.jpg)
+
+Bu depoda yalnız indirme sayfası, APK dosyaları ve ses paketi bulunur. Sorun bildirmek için [Issues](https://github.com/bilalabic/ufuk-indir/issues/new) bölümünü kullanabilirsin.
+
+Tasarlayan ve geliştiren [Bilal Abiç](https://bilalabic.com).
