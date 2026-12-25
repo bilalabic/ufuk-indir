@@ -11,5 +11,11 @@
   "Yeni kelimeler en kolay seviyeden başlıyor, bildikçe yükseliyor.",
   "Kilit ekranı, ana ekran, bildirim ve sayaç ayrı ayrı açılıp kapanıyor.",
   "Yedek alma, geri yükleme ve baştan başlama."
- ]
+ ],
+ "ses": {
+  "id": "1",
+  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-1.bin",
+  "sha256": "4ac0855c0f75ba266b4d5aae823b71eb414ac02eeb0234883f7c6758714f80c6",
+  "size": 27683227
+ }
 }
