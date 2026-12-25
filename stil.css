@@ -59,9 +59,9 @@ section>p,.yazi p{max-width:36em;margin-top:20px;font-size:clamp(18px,1.450vw,21
 .kart.son{justify-content:center;gap:12px;cursor:default}.kart.son h3{margin:0;font-size:40px}.kart.son button{align-self:flex-start;min-height:48px;font-weight:680;color:var(--sun);text-decoration:underline;text-underline-offset:5px}
 
 /* ekranlar */
-.ekranlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,64px);margin-top:clamp(36px,5vw,64px)}
-.ekranlar figure:nth-child(2){margin-top:clamp(0px,6vw,90px)}
-.ekranlar img{width:100%;height:auto;border-radius:clamp(24px,2.600vw,38px);box-shadow:0 0 0 1.5px rgba(255,255,255,.2),0 24px 60px rgba(0,0,0,.4)}
+.ekranlar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,42px);margin-top:clamp(36px,5vw,64px)}
+.ekranlar figure:nth-child(even){margin-top:clamp(0px,6vw,90px)}
+.ekranlar img{width:100%;height:auto;border-radius:clamp(24px,2.6vw,38px);box-shadow:0 0 0 1.5px rgba(255,255,255,.2),0 24px 60px rgba(0,0,0,.4)}
 .ekranlar figcaption{margin-top:22px;color:var(--soft);max-width:24em}.ekranlar b{display:block;color:#fff;font-size:22px;letter-spacing:-.025em;line-height:1.2;margin-bottom:5px}
 
 /* kurulum */
@@ -86,7 +86,7 @@ footer{margin-top:clamp(80px,11vw,150px);padding:34px var(--yan) 44px;background
   .secim{flex-direction:column;gap:0;padding-bottom:0}.secim div{justify-content:space-between;gap:0}.secim button{padding:6px 5px;font-size:16px}.secim button::after{left:5px;right:5px}
   .dene,.kur{grid-template-columns:1fr}.deste{width:100%;max-width:420px;justify-self:center}
   .ekranlar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--yan)*-1);padding:2px var(--yan) 8px;scrollbar-width:none}.ekranlar::-webkit-scrollbar{display:none}
-  .ekranlar figure{flex:0 0 min(74vw,320px);scroll-snap-align:center}.ekranlar figure:nth-child(2){margin-top:0}
+  .ekranlar figure{flex:0 0 min(74vw,320px);scroll-snap-align:center}.ekranlar figure:nth-child(even){margin-top:0}
   .qr{display:none}.yeni{margin-top:0}
 }
 @media(max-width:380px){.ust nav{gap:13px;font-size:16px}.kart{padding:24px 22px}.kart h3{font-size:46px}.secim button{font-size:15px;padding:6px 3px}}

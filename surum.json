@@ -1,22 +1,22 @@
 {
- "code": 6,
- "name": "1.4",
+ "code": 7,
+ "name": "1.5",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.4.apk",
- "sha256": "275b01e242cf405a3efd35b9c6a652217082ae967b98c0abb6c9175dde517407",
- "size": 26619979,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.5.apk",
+ "sha256": "aaea8101dadf9f8160be03a97faefe732eb881caa58af69ab39c8ab886f12a1b",
+ "size": 26714251,
  "notes": [
-  "Yeni pratik: sık karışan kelimeler, cümle kurma, yazma ve yanlışın nedeni. Yanlışlarını ayrı çalışabilirsin.",
-  "Kartlarda önce sen hatırlıyorsun, anlam sonra açılıyor. Turlar 10 kart.",
-  "Altı yeni alan: yemek, spor, duygular, ev, bilim ve medya. Yaklaşık 900 yeni kelime, sesleriyle.",
-  "Pratikteki kısa sözler İngilizce oldu; istersen Öğrenme planı’ndan Türkçeye çevirebilirsin.",
-  "Öğrendiğin kelimeler 3 ve 6 ay sonra yeniden yoklanıyor.",
-  "Kaydırınca yazıların saatin altına girmesi ve pratikte güneşin yazıyı örtmesi düzeltildi."
+  "Yalnız planında seçtiğin seviye ve alanların kelimeleri çıkıyor. Diğerleri ilerlemesiyle bekliyor, yeniden seçince kaldığı yerden sürüyor.",
+  "Yeni Okuma sekmesi: beş seviyede 40 kısa metin. Kelimeye dokun anlamı açılsın, cümle cümle dinle, üç soruyla bitir.",
+  "Söylemeyi dene: kendi sesini kaydet, doğrusuyla karşılaştır. Kayıt telefonundan çıkmaz.",
+  "Kartlar ve pratik baştan çizildi: daha akıcı kaydırma, okunaklı fiil hâlleri, sade düğmeler.",
+  "Tekrar aralıkları, ne kadarını hatırladığına göre sana uyuyor.",
+  "Kullanım özeti Ekran sekmesine taşındı, ayarlar sadeleşti."
  ],
  "ses": {
-  "id": "2",
-  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-2.bin",
-  "sha256": "52163a21ee2dfcb4f7e927de3434937242be9fa2e26862051a248c4c94cc0997",
-  "size": 32175801
+  "id": "3",
+  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-3.bin",
+  "sha256": "2681a38aa24876ed57e0fa393410e0aa441fa6f6b7b8cc28b4bdd71f9434f8fa",
+  "size": 37072318
  }
 }

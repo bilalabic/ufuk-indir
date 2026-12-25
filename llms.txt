@@ -7,7 +7,7 @@
 ## Sık sorulanlar
 
 ### Ufuk ne yapar?
-Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş ve on soruluk pratik turları var.
+Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş, 40 kısa okuma metni ve on soruluk pratik turları var.
 
 ### Ücretsiz mi?
 Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
@@ -16,13 +16,19 @@ Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
 A1’den C1’e beş seviye var, toplam 6.700’den fazla kelime. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
 
 ### Kelimeleri nasıl akılda tutturur?
-Aralıklı tekrar kullanır: kelime 1, 3, 7, 14, 30, 90 ve 180 gün arayla yeniden gelir. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
+Aralıklı tekrar kullanır: kelime 1 günden başlayıp 180 güne uzanan aralıklarla yeniden gelir. Aralıklar, ne kadarını hatırladığına göre sana uyar. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
+
+### Okuma parçaları var mı?
+Var. Beş seviyenin her birinde 8, toplam 40 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, üç soruyla bitirebilirsin.
+
+### Ufuk sesimi kaydeder mi?
+Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok beş saniyelik kayıt sana dinletilir, telefonundan çıkmaz ve uygulamadan çıkınca silinir.
 
 ### Yazılımcılar için kelime var mı?
 Var. Yazılım, yapay zekâ ve veri, siber güvenlik ve bulut ayrı alanlardır. İş, finans, akademik, sağlık, hukuk, turizm, yemek, spor, duygular, ev, bilim ve medya da seçilebilir.
 
 ### İnternetsiz çalışır mı?
-Evet. Kelimeler ve okunuşları uygulamanın içindedir. Örnek cümlelerin sesleri isteğe bağlıdır, bir kez indirilir.
+Evet. Kelimeler ve okunuşları uygulamanın içindedir. Okuma metinleri de içindedir. Örnek cümlelerin ve metinlerin sesleri isteğe bağlıdır, bir kez indirilir.
 
 ### Hangi telefonlarda çalışır?
 Android 8 ve üzeri telefonlarda. iPhone sürümü yok.
