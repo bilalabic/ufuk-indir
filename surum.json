@@ -1,17 +1,15 @@
 {
- "code": 7,
- "name": "1.5",
+ "code": 8,
+ "name": "1.6",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.5.apk",
- "sha256": "aaea8101dadf9f8160be03a97faefe732eb881caa58af69ab39c8ab886f12a1b",
- "size": 26714251,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.6.apk",
+ "sha256": "1766a71ec7facb56a0bd9376ce5a9ee75a20b9e8b90d66ba133114efca4eb4da",
+ "size": 28617011,
  "notes": [
-  "Yalnız planında seçtiğin seviye ve alanların kelimeleri çıkıyor. Diğerleri ilerlemesiyle bekliyor, yeniden seçince kaldığı yerden sürüyor.",
-  "Yeni Okuma sekmesi: beş seviyede 40 kısa metin. Kelimeye dokun anlamı açılsın, cümle cümle dinle, üç soruyla bitir.",
-  "Söylemeyi dene: kendi sesini kaydet, doğrusuyla karşılaştır. Kayıt telefonundan çıkmaz.",
-  "Kartlar ve pratik baştan çizildi: daha akıcı kaydırma, okunaklı fiil hâlleri, sade düğmeler.",
-  "Tekrar aralıkları, ne kadarını hatırladığına göre sana uyuyor.",
-  "Kullanım özeti Ekran sekmesine taşındı, ayarlar sadeleşti."
+  "Akıcılık: sekmeler, kartlar ve pratik daha hızlı açılıyor. Uygulama açıkken arkada duvar kâğıdı çizilmiyor, geri tuşuyla çıkınca kaldığın yerden açılıyor.",
+  "Birbirine benzeyen örnek cümleler yenilendi. Çeviri, imlâ ve anlam düzeltmeleri yapıldı: yaklaşık 150 kelime, yeni cümlelerin sesiyle.",
+  "Yeni kelimelerde alanlar artık gerçekten sırayla geliyor; yalnız kilit ekranına bakanlara da yeni kelime gelmeye devam ediyor.",
+  "“Bunu biliyorum” deyince bazen bir kelimenin atlanması ve telefonun saati değişince tekrarların gecikmesi düzeltildi."
  ],
  "ses": {
   "id": "3",
