@@ -1,23 +1,23 @@
 {
- "code": 9,
- "name": "1.7",
+ "code": 10,
+ "name": "1.8",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.7.apk",
- "sha256": "3e5bea76ddd09160c0ea802dc135922a8a0facd9f9b52eb7ef9a7e1df8c0ac56",
- "size": 31427528,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.8.apk",
+ "sha256": "6766a44cbc9552b719911aaa6ea33e0f7210e3f72fe537c0fae615561258902d",
+ "size": 33786969,
  "notes": [
-  "1.067 yeni kelime: other, something, hundred, a few gibi en çok kullanılanlar dahil. Toplam 7.808 kelime",
-  "20 yeni okuma metni, toplam 60",
-  "Başka bir uygulamada kelimeyi seç, menüden Ufuk’a dokun: anlamını gör, listene ekle",
-  "Ana ekran widget’ı: Ayarlar’dan ekleyebilirsin",
-  "İlerleme ekranı: günlük İngilizcenin yaklaşık yüzde kaçını tanıdığını gör",
-  "“Bildiklerimi yokla” turu ve günde 24 yeni kelime seçeneği",
-  "Yeni kelimelerin cümleleri için ses paketini bir kez yeniden indirmen gerekir"
+  "Yeni bildirim: günün manzarası, örnek cümle ve kalıp. Güneşe dokununca kelimeyi dinlersin",
+  "Bildirimden cevap: anlamını aç, hatırladım ya da hatırlamadım de",
+  "813 yeni kalıp: make a decision, depend on, Would you mind if gibi. Toplam 8.621 kelime ve kalıp",
+  "En çok kullanılan 660 kelimeye ikişer yeni cümle, sesiyle",
+  "Arka planda daha az iş. Ufuk’un işlemciyi ne kadar kullandığını Ayarlar’da görürsün",
+  "Yeni geçişler: dokunduğun kelime kartına uçar, geri hareketi parmağını izler",
+  "Yeni cümleler için ses paketini bir kez yeniden indirmen gerekir (55 MB)"
  ],
  "ses": {
-  "id": "4",
-  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-4.bin",
-  "sha256": "f35cddce692d1515b4ed5bb7faefbe95f623f53b36e9e9e72669f2f7c46359bd",
-  "size": 45507859
+  "id": "5",
+  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-5.bin",
+  "sha256": "9554826cd4032875098c881cd0d182a2e7823b63fc50cffef1204a3eb96729e6",
+  "size": 57822876
  }
 }

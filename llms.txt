@@ -13,7 +13,7 @@ Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelim
 Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
 
 ### Hangi seviyeler için uygun?
-A1’den C1’e beş seviye var, toplam 7.800’den fazla kelime. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
+A1’den C1’e beş seviye var, toplam 8.600’den fazla kelime ve kalıp. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
 
 ### Kelimeleri nasıl akılda tutturur?
 Aralıklı tekrar kullanır: kelime 1 günden başlayıp 180 güne uzanan aralıklarla yeniden gelir. Aralıklar, ne kadarını hatırladığına göre sana uyar. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
@@ -38,6 +38,9 @@ Android 8 ve üzeri telefonlarda. iPhone sürümü yok.
 
 ### Google Play’de var mı?
 Henüz yok. Şimdilik bu sayfadan indirilir; sonraki sürümleri uygulama kendisi haber verir.
+
+### Pili çok tüketir mi?
+Az tüketmesi için tasarlandı: sürekli çalışan bir döngü yoktur, ekran kapanınca tek görsel çizilir. Pil %15’in altındaysa ya da Pil Tasarrufu açıksa çizim durur. Ayarlar’da Ufuk’un kendi telefonunda işlemciyi ne kadar kullandığını görebilirsin.
 
 ### Duvar kâğıdım değişir mi?
 Kilit ekranını seçersen değişir ve Ufuk eskisini saklamaz. Değişmesini istemezsen kelimeyi yalnız bildirimde ya da yalnız uygulamada görebilirsin.
