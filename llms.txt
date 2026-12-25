@@ -7,19 +7,22 @@
 ## Sık sorulanlar
 
 ### Ufuk ne yapar?
-Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş, 40 kısa okuma metni ve on soruluk pratik turları var.
+Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş, 60 kısa okuma metni ve on soruluk pratik turları var.
 
 ### Ücretsiz mi?
 Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
 
 ### Hangi seviyeler için uygun?
-A1’den C1’e beş seviye var, toplam 6.700’den fazla kelime. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
+A1’den C1’e beş seviye var, toplam 7.800’den fazla kelime. Kısa bir test seviyeni tahmin eder. Yeni kelimeler en kolay seviyeden başlar, çoğunu bildiğinde bir üst seviyeye geçer.
 
 ### Kelimeleri nasıl akılda tutturur?
 Aralıklı tekrar kullanır: kelime 1 günden başlayıp 180 güne uzanan aralıklarla yeniden gelir. Aralıklar, ne kadarını hatırladığına göre sana uyar. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
 
+### Başka bir uygulamada gördüğüm kelimeyi ekleyebilir miyim?
+Evet. Tarayıcıda, mesajda ya da kitap uygulamasında kelimeyi seçip açılan menüden Ufuk’a dokun: anlamı çıkar, istersen dinlersin ve listene eklersin. Seçtiğin metin telefonunda kalır; yalnız Cambridge’de aramak istersen tarayıcın açılır.
+
 ### Okuma parçaları var mı?
-Var. Beş seviyenin her birinde 8, toplam 40 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, üç soruyla bitirebilirsin.
+Var. Beş seviyenin her birinde 12, toplam 60 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, üç soruyla bitirebilirsin.
 
 ### Ufuk sesimi kaydeder mi?
 Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok beş saniyelik kayıt sana dinletilir, telefonundan çıkmaz ve uygulamadan çıkınca silinir.
