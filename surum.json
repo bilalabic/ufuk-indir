@@ -1,15 +1,15 @@
 {
- "code": 14,
- "name": "1.11",
+ "code": 15,
+ "name": "1.12",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.11.apk",
- "sha256": "6c011fe5ab20ba2553c59b21c05399d54affdeed0b9dcc3d4b5932608acf9a42",
- "size": 41418001,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.12.apk",
+ "sha256": "eb9d91bb3c94f58966ac714dcb9da8cb41cba28531f789de2af4b980f337ac90",
+ "size": 41442942,
  "notes": [
-  "“Söylemeyi dene” artık seni gerçekten dinliyor: hangi sesin kaydığını (örneğin “th” yerine “t”) ve o sesin nasıl çıkarıldığını söylüyor. İnternetsiz çalışır, sesin telefonundan çıkmaz",
-  "Hece görünümü: üstte doğrusu, altta senin sesin. Hangi heceyi uzatman gerektiğini görürsün",
-  "Ayarlar’daki “Ufuk hakkında” bölümünden bütün sürümlerin değişikliklerine bakabilirsin",
-  "Kayıt, sözün bitince kendiliğinden durur; doğrusunu ve kendi sesini ayrı ayrı dinleyebilirsin"
+  "“Söylemeyi dene” değerlendirme ekranında takılı kalıyordu. Motoru baştan yazıldı, sonuç artık konuşman bitince geliyor",
+  "Değerlendirme sen konuşurken hazırlanıyor. Herhangi bir nedenle yetişmezse ekran beklemiyor, kendi sesini dinleyip karşılaştırabiliyorsun",
+  "Listeden açtığın karttan sonraki kelimeler anlamı kapalı geliyor; önce hatırlamaya çalışıyorsun",
+  "Kelimeler sekmesinin başı sadeleşti"
  ],
  "ses": {
   "id": "6",
