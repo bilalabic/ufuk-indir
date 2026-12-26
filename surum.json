@@ -1,16 +1,15 @@
 {
- "code": 13,
- "name": "1.10",
+ "code": 14,
+ "name": "1.11",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.10.apk",
- "sha256": "2623446d98ea7ba70c8e930bc9b52c43377d665b58d9982d3789c189a0dc4ddc",
- "size": 37616791,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.11.apk",
+ "sha256": "6c011fe5ab20ba2553c59b21c05399d54affdeed0b9dcc3d4b5932608acf9a42",
+ "size": 41418001,
  "notes": [
-  "Her seviye artık dört adım: A1.1 olmazsa olmaz kelimelerle başlar, adım adım zorlaşır",
-  "Eksik temel kelimeler eklendi, temel kelimeler artık alan seçmeden de gelir",
-  "1.000 yeni kelime ve kalıp, hepsi iki kez denetlendi",
-  "60 yeni okuma metni, artık her seviyede 24 metin",
-  "200 yeni pratik sorusu: Türklerin en çok karıştırdıkları"
+  "“Söylemeyi dene” artık seni gerçekten dinliyor: hangi sesin kaydığını (örneğin “th” yerine “t”) ve o sesin nasıl çıkarıldığını söylüyor. İnternetsiz çalışır, sesin telefonundan çıkmaz",
+  "Hece görünümü: üstte doğrusu, altta senin sesin. Hangi heceyi uzatman gerektiğini görürsün",
+  "Ayarlar’daki “Ufuk hakkında” bölümünden bütün sürümlerin değişikliklerine bakabilirsin",
+  "Kayıt, sözün bitince kendiliğinden durur; doğrusunu ve kendi sesini ayrı ayrı dinleyebilirsin"
  ],
  "ses": {
   "id": "6",

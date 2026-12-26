@@ -25,7 +25,7 @@ Evet. Tarayıcıda, mesajda ya da kitap uygulamasında kelimeyi seçip açılan 
 Var. Beş seviyenin her birinde 24, toplam 120 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, üç soruyla bitirebilirsin.
 
 ### Ufuk sesimi kaydeder mi?
-Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok beş saniyelik kayıt sana dinletilir, telefonundan çıkmaz ve uygulamadan çıkınca silinir.
+Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok altı saniyelik kaydı telefonun kendisi, internetsiz değerlendirir ve hangi sesin kaydığını söyler. Kayıt telefonundan çıkmaz, uygulamadan çıkınca silinir.
 
 ### Yazılımcılar için kelime var mı?
 Var. Yazılım, yapay zekâ ve veri, siber güvenlik ve bulut ayrı alanlardır. İş, finans, akademik, sağlık, hukuk, turizm, yemek, spor, duygular, ev, bilim ve medya da seçilebilir.
