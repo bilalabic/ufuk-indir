@@ -1,15 +1,15 @@
 {
- "code": 15,
- "name": "1.12",
+ "code": 16,
+ "name": "1.13",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.12.apk",
- "sha256": "eb9d91bb3c94f58966ac714dcb9da8cb41cba28531f789de2af4b980f337ac90",
- "size": 41442942,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.13.apk",
+ "sha256": "6529400904e54b551368c22473ae86bc593273428098ba710a1cb138d954a3d4",
+ "size": 41385598,
  "notes": [
-  "“Söylemeyi dene” değerlendirme ekranında takılı kalıyordu. Motoru baştan yazıldı, sonuç artık konuşman bitince geliyor",
-  "Değerlendirme sen konuşurken hazırlanıyor. Herhangi bir nedenle yetişmezse ekran beklemiyor, kendi sesini dinleyip karşılaştırabiliyorsun",
-  "Listeden açtığın karttan sonraki kelimeler anlamı kapalı geliyor; önce hatırlamaya çalışıyorsun",
-  "Kelimeler sekmesinin başı sadeleşti"
+  "Uygulama içinden güncelleme Xiaomi, Redmi ve POCO telefonlarda “Kuruluyor” deyip başa dönebiliyordu. Kurulum artık Android’in kendi onay ekranından yapılıyor. Bu sürümü bir kez siteden indirip kurman gerekebilir, ilerlemen silinmez",
+  "1.112 kelimenin sesi yeniden kaydedildi. “finish”, “home”, “five” gibi kelimelerde baştaki ses artık yutulmuyor",
+  "Söylemeyi dene, doğru söylediğin kelimede çok daha seyrek boşuna uyarıyor",
+  "Kelimeler sekmesinde Kartlar ve Pratik yap düğmeleri yenilendi, aradaki boşluk kapandı"
  ],
  "ses": {
   "id": "6",
