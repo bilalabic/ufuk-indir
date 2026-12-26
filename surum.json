@@ -1,16 +1,16 @@
 {
- "code": 11,
- "name": "1.8.1",
+ "code": 12,
+ "name": "1.9",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.8.1.apk",
- "sha256": "d30fd98618e34f25040574f2a46a9f721e6604f7d5acb8120fa47ecf38608f20",
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.9.apk",
+ "sha256": "4792ea4489dd5ad1b6996c6f7cf67c29693730216f9e2481022fe9efeb4d612d",
  "size": 34135191,
  "notes": [
-  "Okuma metinlerinde yanlış karta giden kelimeler düzeltildi",
-  "Kalıpları istemiyorsan plandan kapatabilirsin",
-  "Bildirimdeki güneş her manzarada yumuşak iner, widget yazısı daha rahat okunur",
-  "Kartı aşağı kaydırınca yazı güneşin üstünde kaybolmaz",
-  "Kelime arama daha hızlı"
+  "Yeni tekrar düzeni: her kelimenin aralığı artık senin onu ne kadar iyi hatırladığına göre ayrı ayrı belirlenir",
+  "Çok kelime biriktiyse pratik önce unutulmak üzere olanları kurtarır",
+  "İlerlemen aynen korunur, yeni düzen bir sonraki cevabınla başlar",
+  "Elle seçtiğin kelimeler alan ya da seviye değiştirince kaybolmaz",
+  "Aramada ilk harfin takılması giderildi"
  ],
  "ses": {
   "id": "5",
