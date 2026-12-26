@@ -1,18 +1,16 @@
 {
- "code": 10,
- "name": "1.8",
+ "code": 11,
+ "name": "1.8.1",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.8.apk",
- "sha256": "6766a44cbc9552b719911aaa6ea33e0f7210e3f72fe537c0fae615561258902d",
- "size": 33786969,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.8.1.apk",
+ "sha256": "d30fd98618e34f25040574f2a46a9f721e6604f7d5acb8120fa47ecf38608f20",
+ "size": 34135191,
  "notes": [
-  "Yeni bildirim: günün manzarası, örnek cümle ve kalıp. Güneşe dokununca kelimeyi dinlersin",
-  "Bildirimden cevap: anlamını aç, hatırladım ya da hatırlamadım de",
-  "813 yeni kalıp: make a decision, depend on, Would you mind if gibi. Toplam 8.621 kelime ve kalıp",
-  "En çok kullanılan 660 kelimeye ikişer yeni cümle, sesiyle",
-  "Arka planda daha az iş. Ufuk’un işlemciyi ne kadar kullandığını Ayarlar’da görürsün",
-  "Yeni geçişler: dokunduğun kelime kartına uçar, geri hareketi parmağını izler",
-  "Yeni cümleler için ses paketini bir kez yeniden indirmen gerekir (55 MB)"
+  "Okuma metinlerinde yanlış karta giden kelimeler düzeltildi",
+  "Kalıpları istemiyorsan plandan kapatabilirsin",
+  "Bildirimdeki güneş her manzarada yumuşak iner, widget yazısı daha rahat okunur",
+  "Kartı aşağı kaydırınca yazı güneşin üstünde kaybolmaz",
+  "Kelime arama daha hızlı"
  ],
  "ses": {
   "id": "5",
