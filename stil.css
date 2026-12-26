@@ -102,3 +102,4 @@ footer{margin-top:clamp(80px,11vw,150px);padding:34px var(--yan) 44px;background
 @media(max-width:900px){.gunler button{flex:1;padding-inline:0!important;text-align:center}}
 .sss h2{margin-bottom:30px}.sss details{margin:0;padding:0;max-width:54em}.sss details:last-of-type{border-bottom:1px solid var(--line)}.sss summary{display:flex;align-items:center;gap:20px;padding:20px 0;list-style:none}.sss summary::-webkit-details-marker{display:none}.sss summary::after{content:"";flex:none;margin-left:auto;width:11px;height:11px;border:solid var(--sun);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s}.sss [open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
 .sss h3{font-size:clamp(19px,1.6vw,23px);font-weight:640;letter-spacing:-.02em;margin:0}.sss details p{padding:0 40px 24px 0;max-width:42em;font-size:18px;line-height:1.5;color:rgba(255,255,255,.9)}
+.hepsi{margin-top:16px;font-weight:600}

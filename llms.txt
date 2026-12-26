@@ -45,3 +45,4 @@ Az tüketmesi için tasarlandı: sürekli çalışan bir döngü yoktur, ekran k
 ### Duvar kâğıdım değişir mi?
 Kilit ekranını seçersen değişir ve Ufuk eskisini saklamaz. Değişmesini istemezsen kelimeyi yalnız bildirimde ya da yalnız uygulamada görebilirsin.
 
+Sürüm geçmişi: https://bilalabic.github.io/ufuk-indir/surumler.html
