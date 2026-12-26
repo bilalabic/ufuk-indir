@@ -16,5 +16,11 @@
   "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-6.bin",
   "sha256": "edb49a2dff736adf986fddeacd39682e56d45b38d8fd850ffb9057c9810d18de",
   "size": 72486978
+ },
+ "ekses": {
+  "id": "1",
+  "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-ses-ek-1.bin",
+  "sha256": "df4b10df69c3e58f7d86725906668c85df5db2cfd8a6a6daa4db6749080e6ea6",
+  "size": 72224676
  }
 }
