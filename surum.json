@@ -1,15 +1,16 @@
 {
- "code": 16,
- "name": "1.13",
+ "code": 17,
+ "name": "1.14",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.13.apk",
- "sha256": "6529400904e54b551368c22473ae86bc593273428098ba710a1cb138d954a3d4",
- "size": 41385598,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.14.apk",
+ "sha256": "eebadf8168043c28f598fe9803b3ce2057a339357ed683f22010685c1fc15435",
+ "size": 41680572,
  "notes": [
-  "Uygulama içinden güncelleme Xiaomi, Redmi ve POCO telefonlarda “Kuruluyor” deyip başa dönebiliyordu. Kurulum artık Android’in kendi onay ekranından yapılıyor. Bu sürümü bir kez siteden indirip kurman gerekebilir, ilerlemen silinmez",
-  "1.112 kelimenin sesi yeniden kaydedildi. “finish”, “home”, “five” gibi kelimelerde baştaki ses artık yutulmuyor",
-  "Söylemeyi dene, doğru söylediğin kelimede çok daha seyrek boşuna uyarıyor",
-  "Kelimeler sekmesinde Kartlar ve Pratik yap düğmeleri yenilendi, aradaki boşluk kapandı"
+  "Okuma 120 metinden 200 metne çıktı. Her seviyede dört bölümlük bir hikâye, kısa notlar ve uzun okumalar var. Metinleri türüne göre süzebilirsin",
+  "Okuma soruları metne göre 2 ile 6 arasında. Olayları sıraya koyma ve cevabı gösteren cümleyi metinde bulma soruları eklendi",
+  "Arama baştan yazıldı. “nayt”, “beatiful”, “went” ya da “koşuyorum” yazınca da doğru kelimeyi bulur",
+  "Kartlardaki bütün cümleler sesli. Ayarlar’daki Sesler bölümünden ek paketi indir",
+  "Kelimeler sekmesinde tekrar eden plan ve seviye bilgileri tek satırda toplandı"
  ],
  "ses": {
   "id": "6",
