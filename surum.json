@@ -1,13 +1,14 @@
 {
- "code": 18,
- "name": "1.15",
+ "code": 19,
+ "name": "1.16",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.15.apk",
- "sha256": "aa4f48065187318b8e70b0f4581a0874c71bf56ff8c18ca7a67f90ce31553f4b",
- "size": 41680572,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.16.apk",
+ "sha256": "8104cb7fcbfa461df3fd72e59dab691b946903097032af77b13f6ffda82baee7",
+ "size": 41684668,
  "notes": [
-  "Söylemeyi dene, listeden ya da Kartlar’dan açılan kelimelerde “karşılaştırıyorum” ekranında takılıyordu. Değerlendirme bitiyor ama sonuç altta bekleyen karta gidiyordu. Artık sonuç konuştuğun kartta görünüyor",
-  "Konuşurken ses dalgası da artık hareket ediyor"
+  "Okurken geri yapınca metin küçülüp ekranda öyle kalabiliyordu. Artık ya tam kapanıyor ya da eski boyuna dönüyor",
+  "Okurken açık bir kelime kutusu varsa geri hareketi önce onu kapatıyor, metin yerinde kalıyor",
+  "“B 5” gibi kısa ifadeler artık iki satıra bölünmüyor"
  ],
  "ses": {
   "id": "6",
