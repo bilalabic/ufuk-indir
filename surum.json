@@ -1,14 +1,14 @@
 {
- "code": 19,
- "name": "1.16",
+ "code": 20,
+ "name": "1.17",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.16.apk",
- "sha256": "8104cb7fcbfa461df3fd72e59dab691b946903097032af77b13f6ffda82baee7",
- "size": 41684668,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.17.apk",
+ "sha256": "fdcdf3e07320d0e06bcf5f429623ca3b20debe9382ff8d534ba83d5d704f26aa",
+ "size": 41680572,
  "notes": [
-  "Okurken geri yapınca metin küçülüp ekranda öyle kalabiliyordu. Artık ya tam kapanıyor ya da eski boyuna dönüyor",
-  "Okurken açık bir kelime kutusu varsa geri hareketi önce onu kapatıyor, metin yerinde kalıyor",
-  "“B 5” gibi kısa ifadeler artık iki satıra bölünmüyor"
+  "Şapkalı kelimelerin yazımı sözlüğe göre denetlendi, eksik kalan yerler düzeltildi",
+  "İki ayrı yazımıyla iki kez sorulan dört kelime (email, makeup, brand new, out of date) teke indi",
+  "“Geri al” düğmesine art arda iki kez dokununca oluşan hata giderildi"
  ],
  "ses": {
   "id": "6",
