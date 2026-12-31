@@ -1,14 +1,17 @@
 {
- "code": 20,
- "name": "1.17",
+ "code": 21,
+ "name": "1.18",
  "minSdk": 26,
- "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.17.apk",
- "sha256": "fdcdf3e07320d0e06bcf5f429623ca3b20debe9382ff8d534ba83d5d704f26aa",
- "size": 41680572,
+ "url": "https://raw.githubusercontent.com/bilalabic/ufuk-indir/main/ufuk-1.18.apk",
+ "sha256": "a1986d8c7aa5a35a6be82e796eda2ddcc100ba10ef9568f32a94f05ef422fab3",
+ "size": 35704760,
  "notes": [
-  "Şapkalı kelimelerin yazımı sözlüğe göre denetlendi, eksik kalan yerler düzeltildi",
-  "İki ayrı yazımıyla iki kez sorulan dört kelime (email, makeup, brand new, out of date) teke indi",
-  "“Geri al” düğmesine art arda iki kez dokununca oluşan hata giderildi"
+  "Söylemeyi dene artık yanlış çıkan sesi kelimenin üstünde gösterir ve nasıl düzelteceğini söyler. Emin olmadığında “tam net değil” der.",
+  "Sayılar üç kartta toplandı: 0–20; onluklar, yüz, bin; sıra sayıları ve tarih. Dokunduğun sayıyı okur. Eski ilerlemen durur.",
+  "Pratik’te yeni soru: duyduğun sayıyı, yılı ya da sırayı kendi tuşlarıyla rakamla yaz.",
+  "Kilit ekranı daha az pil harcar, uygulama daha hızlı açılır, indirme boyutu küçüldü.",
+  "Arama, tekrar düzeni ve pratik şıkları iyileşti; kelime ve metinler baştan denetlendi.",
+  "Doğru söylenen kelimeyi tanımama azaldı. Yedekleme, bildirim ve güncellemede 24 hata giderildi."
  ],
  "ses": {
   "id": "6",

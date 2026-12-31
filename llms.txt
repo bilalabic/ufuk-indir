@@ -13,7 +13,7 @@ Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelim
 Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
 
 ### Hangi seviyeler için uygun?
-A1’den C1’e beş seviye var, toplam 9.700’den fazla kelime ve kalıp. Kısa bir test seviyeni tahmin eder. Her seviye dört adımdır (A1.1, A1.2…): önce olmazsa olmaz kelimeler gelir, giderek zorlaşır. Kelimelerin çoğunu bildiğinde uygulama bir sonraki adıma geçer.
+A1’den C1’e beş seviye var, toplam 9.600’den fazla kelime ve kalıp. Kısa bir test seviyeni tahmin eder. Her seviye dört adımdır (A1.1, A1.2…): önce olmazsa olmaz kelimeler gelir, giderek zorlaşır. Kelimelerin çoğunu bildiğinde uygulama bir sonraki adıma geçer.
 
 ### Kelimeleri nasıl akılda tutturur?
 Aralıklı tekrar kullanır: kelime 1 günden başlayıp 180 güne uzanan aralıklarla yeniden gelir. Aralıklar, ne kadarını hatırladığına göre sana uyar. Yalnız görmek yetmez, son basamaklara hatırlayarak geçersin. Unuttuğun kelime ertesi gün yeniden sorulur.
