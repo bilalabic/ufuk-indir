@@ -7,7 +7,7 @@
 ## Sık sorulanlar
 
 ### Ufuk ne yapar?
-Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş, 120 kısa okuma metni ve on soruluk pratik turları var.
+Ufuk, Android telefonunun kilit ekranında her açılışta bir İngilizce kelime gösterir: okunuşu, Türkçesi ve örnek cümlesiyle. Uygulamanın içinde kelime kartları, sesli okunuş, 200 kısa okuma metni ve on soruluk pratik turları var.
 
 ### Ücretsiz mi?
 Evet. Ufuk ücretsizdir; reklam, üyelik ve hesap yoktur.
@@ -22,10 +22,10 @@ Aralıklı tekrar kullanır: kelime 1 günden başlayıp 180 güne uzanan aralı
 Evet. Tarayıcıda, mesajda ya da kitap uygulamasında kelimeyi seçip açılan menüden Ufuk’a dokun: anlamı çıkar, istersen dinlersin ve listene eklersin. Seçtiğin metin telefonunda kalır; yalnız Cambridge’de aramak istersen tarayıcın açılır.
 
 ### Okuma parçaları var mı?
-Var. Beş seviyenin her birinde 24, toplam 120 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, üç soruyla bitirebilirsin.
+Var. Beş seviyenin her birinde 40, toplam 200 özgün metin bulunur: hikâye, bilim, tarih, yazılım ve günlük hayat. Kelimeye dokununca anlamı ve cümlenin Türkçesi açılır; metni sesli dinleyebilir, sonunda birkaç soruyla kendini yoklayabilirsin.
 
 ### Ufuk sesimi kaydeder mi?
-Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok altı saniyelik kaydı telefonun kendisi, internetsiz değerlendirir ve hangi sesin kaydığını söyler. Kayıt telefonundan çıkmaz, uygulamadan çıkınca silinir.
+Yalnız kelime kartında “Söylemeyi dene”ye basarsan. En çok altı saniyelik kaydı telefonun kendisi, internetsiz değerlendirir ve hangi sesin kaydığını, nasıl düzelteceğini söyler. Emin olmadığı sesi yanlış saymaz. Kayıt telefonundan çıkmaz, uygulamadan çıkınca silinir.
 
 ### Yazılımcılar için kelime var mı?
 Var. Yazılım, yapay zekâ ve veri, siber güvenlik ve bulut ayrı alanlardır. İş, finans, akademik, sağlık, hukuk, turizm, yemek, spor, duygular, ev, bilim ve medya da seçilebilir.
